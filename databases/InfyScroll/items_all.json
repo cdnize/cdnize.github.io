@@ -712,7 +712,7 @@
       "action": "next",
       "append": "element",
       "nextLink": "a[rel='next']:not([aria-disabled])",
-      "pageElement": "div[class*='ListView-module__container'] ul[data-listview-component='items-list']",
+      "pageElement": "div[class*='listContainer'] ul[data-listview-component='items-list']",
       "pageElementIframe": "import",
       "scrollUpdateAddress": "false",
       "url": "<usw><xf>^https://github\\.com/[^/]+/[^/]+/(issues)",
