@@ -141,8 +141,8 @@
     "data": {
       "action": "click",
       "append": "element",
-      "clickElement": "#cm_cr-pagination_bar a[data-hook='show-more-button']",
-      "pageElement": "#cm_cr-review_list > *",
+      "clickElement": "button[data-testid='arp-load-more-reviews']",
+      "pageElement": "ul.arp-review-items > *",
       "url": "^https://(\\w+\\.)?amazon\\.(?:\\w{2,3}(?:\\.\\w{2})?)/.*[review]?",
       "exampleUrl": "https://www.amazon.com/product-reviews/B0CPP2JGZY"
     }
